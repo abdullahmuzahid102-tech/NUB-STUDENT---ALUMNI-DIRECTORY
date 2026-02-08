@@ -1,0 +1,7 @@
+Zarin Tasnim Rothy,2015,Software Engineer,NORTHERN UNIVERSITY BANGLADESH,Computer Science
+Karim,2014,AI Researcher,OpenAI,AI
+Selina,2013,Power Engineer,Siemens,EEE
+Muzahid,23,enginneer,google,CSE
+SRFDFGHK,ESFRDTFYUGJ,FDXGHJ,ESRDTFYGU,ESRDTFYUG
+ERA,24,PROGRAMMER,SQ,CSE
+DFGH,S,D,S,Q

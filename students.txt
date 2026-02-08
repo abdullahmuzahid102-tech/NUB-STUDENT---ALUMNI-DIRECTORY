@@ -1,0 +1,11 @@
+41240302510,Abdullah,Computer Science,abdullah@email.com,AI
+221-15-5678,Sadia,EEE,sadia@email.com,Power Systems
+41240302560,khadija Akter,CSE,khadijaakter@gmail.com,General
+41240302563,Tasnim Oishe,CSE,oishe354@gmail.com,AI Project
+2345678,ASDFGH,SDFGHJ,SDFGHJKL,SDFGHJKL
+41240302563,FGHJ,CSE,TASNIKN,HJ
+,KHADIJA,CSE,SHORNALY AKTER,General
+41240302566,RAZIA SHIMU,COMPUTER SCIENCE,raziashimu@gmail.com,General
+5642w5718`6435,sdfgzfahgj,cse,sr1wtyoqliugjfdhf,General
+2467,fdsdgd,cxfsre,dssffdg,General
+2560,SHORNA,CSE,KHADIJA@GMAIL.COM,General

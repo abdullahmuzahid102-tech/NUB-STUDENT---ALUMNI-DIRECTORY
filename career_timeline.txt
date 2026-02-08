@@ -1,0 +1,26 @@
+Zarin Tasnim Rothy,2023-Present,Lecturer Dept. of CSE,Northern University of Bangladesh
+
+Zarin Tasnim Rothy,2021-2022,MSc in Information System Security,Bangladesh University of Professionals (BUP)
+- Creating Test cases
+- Writing BRD & SRS
+- Functional & Nonfunctional testing
+- API & Regression testing
+- Redmine
+- Test Plan & Design
+- System Testing
+
+Zarin Tasnim Rothy,2020-2021,SQA Intern,DataSoft Systems Bangladesh  Ltd | Testing newly released features | Manual regression and load testing | Cross-checking the data | Ensure UI/UX as per Figma | Bug findings | Collaborating with devs |, Bridge tech & stakeholders
+
+
+
+Zarin Tasnim Rothy,2019-2020,Software Quality Assurance Engineer,DataSoft Systems Bangladesh Ltd.
+- Manual testing
+- Bug finding & reporting
+- User Acceptance Testing (UAT)
+- Test Case writing
+- Test Plan & Design
+- Regression & Re-testing
+- Automation
+
+ewf,few,wefa,
+abdullah al Muzahid,2000,google,ok
